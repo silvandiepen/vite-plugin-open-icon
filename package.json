@@ -8,6 +8,9 @@
     "apps/*"
   ],
   "scripts": {
+    "check:catalog": "node scripts/catalog/check.mjs",
+    "check:catalog:release": "node scripts/catalog/check.mjs --release",
+    "test:catalog": "node --test scripts/catalog/*.test.mjs",
     "build": "npm run build:transform && npm run build:svg && npm run build:open-icon && npm run build:vue && npm run build:react && npm run build:wc && npm run build:ng && npm run build:vite-plugin && npm run build:api && npm run build:site",
     "build:open-icon": "npm --workspace open-icon run build",
     "build:vue": "npm --workspace vue-open-icon run build",
@@ -30,7 +33,7 @@
     "typecheck:vite-plugin": "npm --workspace vite-plugin-open-icon run typecheck",
     "typecheck:api": "npm --workspace open-icon-api run typecheck",
     "typecheck:site": "npm --workspace open-icon-org run typecheck",
-    "test": "npm run test:release-notes && npm run test:transform && npm run test:svg && npm run test:open-icon && npm run test:vue && npm run test:react && npm run test:wc && npm run test:ng && npm run test:vite-plugin && npm run test:api && npm run test:site",
+    "test": "npm run check:catalog && npm run test:catalog && npm run test:release-notes && npm run test:transform && npm run test:svg && npm run test:open-icon && npm run test:vue && npm run test:react && npm run test:wc && npm run test:ng && npm run test:vite-plugin && npm run test:api && npm run test:site",
     "test:release-notes": "node --test ./scripts/release-notes.test.mjs",
     "test:open-icon": "npm --workspace open-icon run test",
     "test:vue": "npm --workspace vue-open-icon run test",

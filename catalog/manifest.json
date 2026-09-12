@@ -1,0 +1,1292 @@
+{
+  "schemaVersion": 2,
+  "categories": [
+    {
+      "id": "actions",
+      "label": "Actions",
+      "description": "Common interface actions and feedback."
+    },
+    {
+      "id": "navigation",
+      "label": "Navigation",
+      "description": "Movement and destinations within an interface."
+    },
+    {
+      "id": "files",
+      "label": "Files",
+      "description": "Documents, directories and storage organization."
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "description": "Dates, schedules and timekeeping."
+    },
+    {
+      "id": "people",
+      "label": "People",
+      "description": "Accounts, individuals and groups."
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "description": "Protection, access and verification."
+    },
+    {
+      "id": "communication",
+      "label": "Communication",
+      "description": "Messages and notifications."
+    },
+    {
+      "id": "media",
+      "label": "Media",
+      "description": "Capture and playback controls."
+    },
+    {
+      "id": "connectivity",
+      "label": "Connectivity",
+      "description": "Device and network connections."
+    },
+    {
+      "id": "commerce",
+      "label": "Commerce",
+      "description": "Money and payment methods."
+    }
+  ],
+  "icons": [
+    {
+      "id": "search",
+      "name": "search",
+      "label": "Search",
+      "description": "Find content using a magnifying glass.",
+      "source": "ui/search-m.svg",
+      "category": "actions",
+      "tags": [
+        "magnifier",
+        "query",
+        "discover"
+      ],
+      "aliases": [
+        "find",
+        "lookup"
+      ],
+      "family": "search",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "add",
+      "name": "add",
+      "label": "Add",
+      "description": "Create an item with a plus sign.",
+      "source": "ui/add-m.svg",
+      "category": "actions",
+      "tags": [
+        "new",
+        "insert"
+      ],
+      "aliases": [
+        "plus",
+        "create"
+      ],
+      "family": "add",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "close",
+      "name": "close",
+      "label": "Close",
+      "description": "Dismiss a view with a diagonal cross.",
+      "source": "ui/multiply-m.svg",
+      "category": "actions",
+      "tags": [
+        "cancel",
+        "dialog"
+      ],
+      "aliases": [
+        "dismiss",
+        "x"
+      ],
+      "family": "close",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "minus",
+      "name": "minus",
+      "label": "Minus",
+      "description": "Subtract a value or collapse an item.",
+      "source": "ui/subtract-m.svg",
+      "category": "actions",
+      "tags": [
+        "reduce",
+        "collapse"
+      ],
+      "aliases": [
+        "subtract"
+      ],
+      "family": "minus",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "check",
+      "name": "check",
+      "label": "Check",
+      "description": "Mark an item as complete with a checkmark.",
+      "source": "ui/check-m.svg",
+      "category": "actions",
+      "tags": [
+        "done",
+        "success",
+        "complete"
+      ],
+      "aliases": [
+        "tick"
+      ],
+      "family": "check",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "edit",
+      "name": "edit",
+      "label": "Edit",
+      "description": "Change existing content using a pencil.",
+      "source": "ui/edit-m.svg",
+      "category": "actions",
+      "tags": [
+        "modify",
+        "write"
+      ],
+      "aliases": [
+        "pencil"
+      ],
+      "family": "edit",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "trash",
+      "name": "trash",
+      "label": "Trash",
+      "description": "Discard an item using a waste-bin symbol.",
+      "source": "ui/trash.svg",
+      "category": "actions",
+      "tags": [
+        "remove",
+        "discard"
+      ],
+      "aliases": [
+        "delete",
+        "bin"
+      ],
+      "family": "trash",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "heart",
+      "name": "heart",
+      "label": "Heart",
+      "description": "Express a like or favorite with a heart outline.",
+      "source": "ui/heart-m.svg",
+      "category": "actions",
+      "tags": [
+        "like",
+        "favorite",
+        "love"
+      ],
+      "aliases": [],
+      "family": "heart",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "star",
+      "name": "star",
+      "label": "Star",
+      "description": "Mark a favorite or rating with a five-pointed star.",
+      "source": "ui/star-m.svg",
+      "category": "actions",
+      "tags": [
+        "rating",
+        "favorite"
+      ],
+      "aliases": [],
+      "family": "star",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "eye",
+      "name": "eye",
+      "label": "Eye",
+      "description": "Show content or indicate that it is visible.",
+      "source": "ui/visible-m.svg",
+      "category": "actions",
+      "tags": [
+        "visibility",
+        "preview"
+      ],
+      "aliases": [
+        "visible",
+        "show"
+      ],
+      "family": "visibility",
+      "state": "visible",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "eye-off",
+      "name": "eye-off",
+      "label": "Eye off",
+      "description": "Hide content or indicate that it is not visible.",
+      "source": "ui/invisible-m.svg",
+      "category": "actions",
+      "tags": [
+        "visibility",
+        "private"
+      ],
+      "aliases": [
+        "invisible",
+        "hide"
+      ],
+      "family": "visibility",
+      "state": "hidden",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "info",
+      "name": "info",
+      "label": "Information",
+      "description": "Provide contextual information using a lowercase i.",
+      "source": "ui/info-m.svg",
+      "category": "actions",
+      "tags": [
+        "help",
+        "details"
+      ],
+      "aliases": [
+        "information"
+      ],
+      "family": "information",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "help",
+      "name": "help",
+      "label": "Help",
+      "description": "Ask a question or open contextual help.",
+      "source": "ui/question-mark-m.svg",
+      "category": "actions",
+      "tags": [
+        "support",
+        "unknown"
+      ],
+      "aliases": [
+        "question"
+      ],
+      "family": "help",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "warning",
+      "name": "warning",
+      "label": "Warning",
+      "description": "Draw attention to a warning inside a triangle.",
+      "source": "ui/triangled-exclamation-mark.svg",
+      "category": "actions",
+      "tags": [
+        "caution",
+        "error"
+      ],
+      "aliases": [
+        "alert"
+      ],
+      "family": "warning",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "home",
+      "name": "home",
+      "label": "Home",
+      "description": "Open the home view using a house outline.",
+      "source": "ui/building-house.svg",
+      "category": "navigation",
+      "tags": [
+        "start",
+        "building"
+      ],
+      "aliases": [
+        "house"
+      ],
+      "family": "home",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "arrow-left",
+      "name": "arrow-left",
+      "label": "Arrow left",
+      "description": "Point left or navigate back.",
+      "source": "arrows/icon_arrow-left.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "previous"
+      ],
+      "aliases": [
+        "back"
+      ],
+      "family": "arrow",
+      "state": "default",
+      "direction": "left",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "arrow-right",
+      "name": "arrow-right",
+      "label": "Arrow right",
+      "description": "Point right or navigate forward.",
+      "source": "arrows/icon_arrow-right.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "next"
+      ],
+      "aliases": [
+        "forward"
+      ],
+      "family": "arrow",
+      "state": "default",
+      "direction": "right",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "arrow-up",
+      "name": "arrow-up",
+      "label": "Arrow up",
+      "description": "Point upward or move an item up.",
+      "source": "arrows/icon_arrow-up.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "above"
+      ],
+      "aliases": [],
+      "family": "arrow",
+      "state": "default",
+      "direction": "up",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "arrow-down",
+      "name": "arrow-down",
+      "label": "Arrow down",
+      "description": "Point downward or move an item down.",
+      "source": "arrows/icon_arrow-down.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "below"
+      ],
+      "aliases": [],
+      "family": "arrow",
+      "state": "default",
+      "direction": "down",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "chevron-left",
+      "name": "chevron-left",
+      "label": "Chevron left",
+      "description": "Indicate a previous item with a compact left chevron.",
+      "source": "arrows/icon_chevron-left.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "previous"
+      ],
+      "aliases": [],
+      "family": "chevron",
+      "state": "default",
+      "direction": "left",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "chevron-right",
+      "name": "chevron-right",
+      "label": "Chevron right",
+      "description": "Indicate a next item with a compact right chevron.",
+      "source": "arrows/icon_chevron-right.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "next"
+      ],
+      "aliases": [],
+      "family": "chevron",
+      "state": "default",
+      "direction": "right",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "chevron-up",
+      "name": "chevron-up",
+      "label": "Chevron up",
+      "description": "Indicate upward navigation with a compact chevron.",
+      "source": "arrows/icon_chevron-up.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "collapse"
+      ],
+      "aliases": [],
+      "family": "chevron",
+      "state": "default",
+      "direction": "up",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "chevron-down",
+      "name": "chevron-down",
+      "label": "Chevron down",
+      "description": "Indicate downward navigation with a compact chevron.",
+      "source": "arrows/icon_chevron-down.svg",
+      "category": "navigation",
+      "tags": [
+        "direction",
+        "expand"
+      ],
+      "aliases": [],
+      "family": "chevron",
+      "state": "default",
+      "direction": "down",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "download",
+      "name": "download",
+      "label": "Download",
+      "description": "Move content from a remote destination to this device.",
+      "source": "arrows/icon_arrow-download.svg",
+      "category": "actions",
+      "tags": [
+        "file",
+        "receive"
+      ],
+      "aliases": [],
+      "family": "transfer",
+      "state": "download",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "upload",
+      "name": "upload",
+      "label": "Upload",
+      "description": "Send content from this device to a destination.",
+      "source": "arrows/icon_arrow-upload.svg",
+      "category": "actions",
+      "tags": [
+        "file",
+        "send"
+      ],
+      "aliases": [],
+      "family": "transfer",
+      "state": "upload",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "link",
+      "name": "link",
+      "label": "Link",
+      "description": "Connect content to another destination using chain links.",
+      "source": "ui/link.svg",
+      "category": "actions",
+      "tags": [
+        "url",
+        "connection"
+      ],
+      "aliases": [
+        "hyperlink"
+      ],
+      "family": "link",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "file",
+      "name": "file",
+      "label": "File",
+      "description": "Represent a document using a folded-corner sheet.",
+      "source": "ui/file.svg",
+      "category": "files",
+      "tags": [
+        "page",
+        "storage"
+      ],
+      "aliases": [
+        "document"
+      ],
+      "family": "file",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "file-text",
+      "name": "file-text",
+      "label": "Text file",
+      "description": "Represent a document containing written text.",
+      "source": "ui/file-text.svg",
+      "category": "files",
+      "tags": [
+        "document",
+        "content"
+      ],
+      "aliases": [],
+      "family": "file",
+      "state": "text",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "folder",
+      "name": "folder",
+      "label": "Folder",
+      "description": "Group files in a closed folder.",
+      "source": "ui/folder.svg",
+      "category": "files",
+      "tags": [
+        "organize",
+        "storage"
+      ],
+      "aliases": [
+        "directory"
+      ],
+      "family": "folder",
+      "state": "closed",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "folder-add",
+      "name": "folder-add",
+      "label": "Add folder",
+      "description": "Create a folder, shown with a plus indicator.",
+      "source": "ui/folder-add.svg",
+      "category": "files",
+      "tags": [
+        "directory",
+        "new",
+        "create"
+      ],
+      "aliases": [],
+      "family": "folder",
+      "state": "add",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "calendar",
+      "name": "calendar",
+      "label": "Calendar",
+      "description": "Represent dates with a detailed monthly calendar grid.",
+      "source": "ui/calendar.svg",
+      "category": "time",
+      "tags": [
+        "schedule",
+        "month"
+      ],
+      "aliases": [
+        "date"
+      ],
+      "family": "calendar",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Detailed grid needs review at 16, 20 and 24 CSS pixels."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "clock",
+      "name": "clock",
+      "label": "Clock",
+      "description": "Represent time with an analog clock face and hands.",
+      "source": "ui/clock.svg",
+      "category": "time",
+      "tags": [
+        "hour",
+        "schedule"
+      ],
+      "aliases": [
+        "time"
+      ],
+      "family": "clock",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Known defect: transformed hands have no stroke; requires repair before approval."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "user",
+      "name": "user",
+      "label": "User",
+      "description": "Represent a person's account using a head and shoulders.",
+      "source": "ui/user-m.svg",
+      "category": "people",
+      "tags": [
+        "profile",
+        "member"
+      ],
+      "aliases": [
+        "person",
+        "account"
+      ],
+      "family": "user",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "users",
+      "name": "users",
+      "label": "Users",
+      "description": "Represent multiple people or accounts.",
+      "source": "ui/users.svg",
+      "category": "people",
+      "tags": [
+        "group",
+        "team",
+        "members"
+      ],
+      "aliases": [],
+      "family": "users",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "lock",
+      "name": "lock",
+      "label": "Lock",
+      "description": "Indicate a locked or protected item with a closed padlock.",
+      "source": "ui/lock.svg",
+      "category": "security",
+      "tags": [
+        "secure",
+        "privacy",
+        "padlock"
+      ],
+      "aliases": [
+        "locked"
+      ],
+      "family": "lock",
+      "state": "locked",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "unlock",
+      "name": "unlock",
+      "label": "Unlock",
+      "description": "Indicate an unlocked item with an open padlock.",
+      "source": "ui/unlock.svg",
+      "category": "security",
+      "tags": [
+        "access",
+        "padlock"
+      ],
+      "aliases": [
+        "unlocked"
+      ],
+      "family": "lock",
+      "state": "unlocked",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "shield-check",
+      "name": "shield-check",
+      "label": "Shield check",
+      "description": "Indicate a successful security check with a marked shield.",
+      "source": "misc/shield-check.svg",
+      "category": "security",
+      "tags": [
+        "verified",
+        "secure",
+        "approved"
+      ],
+      "aliases": [],
+      "family": "shield",
+      "state": "verified",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "sliders",
+      "name": "sliders",
+      "label": "Sliders",
+      "description": "Adjust options using three horizontal slider controls.",
+      "source": "ui/settings.svg",
+      "category": "actions",
+      "tags": [
+        "settings",
+        "preferences",
+        "controls"
+      ],
+      "aliases": [
+        "adjustments"
+      ],
+      "family": "sliders",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "gear",
+      "name": "gear",
+      "label": "Gear",
+      "description": "Represent settings or configuration using a toothed gear.",
+      "source": "ui/radar.svg",
+      "category": "actions",
+      "tags": [
+        "configuration",
+        "preferences"
+      ],
+      "aliases": [
+        "cog",
+        "settings"
+      ],
+      "family": "gear",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Source is currently named radar; confirm small-size weight before approval."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "mail",
+      "name": "mail",
+      "label": "Mail",
+      "description": "Represent a message with a closed envelope.",
+      "source": "media/icon_mail.svg",
+      "category": "communication",
+      "tags": [
+        "message",
+        "inbox"
+      ],
+      "aliases": [
+        "email",
+        "envelope"
+      ],
+      "family": "mail",
+      "state": "closed",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "send",
+      "name": "send",
+      "label": "Send",
+      "description": "Send a message using a paper-plane symbol.",
+      "source": "media/icon_paperplane.svg",
+      "category": "communication",
+      "tags": [
+        "message",
+        "outgoing"
+      ],
+      "aliases": [
+        "paper-plane"
+      ],
+      "family": "send",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "bell",
+      "name": "bell",
+      "label": "Bell",
+      "description": "Indicate notifications using a bell.",
+      "source": "media/icon_alarm-bell.svg",
+      "category": "communication",
+      "tags": [
+        "alert",
+        "reminder"
+      ],
+      "aliases": [
+        "notification"
+      ],
+      "family": "bell",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "camera",
+      "name": "camera",
+      "label": "Camera",
+      "description": "Capture a photograph using a still camera.",
+      "source": "media/icon_camera.svg",
+      "category": "media",
+      "tags": [
+        "photo",
+        "capture"
+      ],
+      "aliases": [],
+      "family": "camera",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "microphone",
+      "name": "microphone",
+      "label": "Microphone",
+      "description": "Capture voice or audio using a microphone.",
+      "source": "media/icon_microphone.svg",
+      "category": "media",
+      "tags": [
+        "record",
+        "voice",
+        "audio"
+      ],
+      "aliases": [
+        "mic"
+      ],
+      "family": "microphone",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "play",
+      "name": "play",
+      "label": "Play",
+      "description": "Start media playback using a right-pointing triangle.",
+      "source": "media/icon_playback-play.svg",
+      "category": "media",
+      "tags": [
+        "start",
+        "video",
+        "audio"
+      ],
+      "aliases": [],
+      "family": "playback",
+      "state": "playing",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "pause",
+      "name": "pause",
+      "label": "Pause",
+      "description": "Pause media playback using two vertical bars.",
+      "source": "media/icon_playback-pause.svg",
+      "category": "media",
+      "tags": [
+        "stop",
+        "video",
+        "audio"
+      ],
+      "aliases": [],
+      "family": "playback",
+      "state": "paused",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "wifi",
+      "name": "wifi",
+      "label": "Wi-Fi",
+      "description": "Represent wireless connectivity using curved signal bars.",
+      "source": "media/icon_wifi.svg",
+      "category": "connectivity",
+      "tags": [
+        "network",
+        "internet"
+      ],
+      "aliases": [
+        "wireless"
+      ],
+      "family": "wifi",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "bluetooth",
+      "name": "bluetooth",
+      "label": "Bluetooth",
+      "description": "Represent Bluetooth connectivity with its standard symbol.",
+      "source": "media/icon_bluetooth.svg",
+      "category": "connectivity",
+      "tags": [
+        "wireless",
+        "pair",
+        "device"
+      ],
+      "aliases": [],
+      "family": "bluetooth",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "credit-card",
+      "name": "credit-card",
+      "label": "Credit card",
+      "description": "Represent card payments using a payment-card outline.",
+      "source": "misc/credit-card.svg",
+      "category": "commerce",
+      "tags": [
+        "billing",
+        "payment",
+        "bank"
+      ],
+      "aliases": [
+        "payment-card"
+      ],
+      "family": "credit-card",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "wallet",
+      "name": "wallet",
+      "label": "Wallet",
+      "description": "Represent stored money using a wallet containing notes.",
+      "source": "misc/wallet.svg",
+      "category": "commerce",
+      "tags": [
+        "money",
+        "cash",
+        "payment"
+      ],
+      "aliases": [],
+      "family": "wallet",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    }
+  ]
+}
